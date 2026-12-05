@@ -2,7 +2,7 @@
 
 [![make.fun](https://make.fun/badge/u-jackxyz72-the-headline-from-crypto-s-last-day-7da6dd4c.svg)](https://make.fun/bounty/u-jackxyz72-the-headline-from-crypto-s-last-day-7da6dd4c)
 [![rank](https://make.fun/badge/u-jackxyz72-the-headline-from-crypto-s-last-day-7da6dd4c/doms99999/crypto-last-day-headline/rank.svg)](https://make.fun/bounty/u-jackxyz72-the-headline-from-crypto-s-last-day-7da6dd4c)
-[![reward](https://make.fun/badge/u-jackxyz72-the-headline-from-crypto-s-last-day-7da6dd4c/reward.svg)](https://make.fun/bounty/u-jackxyz72-the-headline-from-crypto-s-last-day-7da6dd4c)
+[![reward](https://make.fun/badge/u-jackxyz72-the-headline-from-crypto-s-last-day-7da6dd4c/doms99999/crypto-last-day-headline/reward.svg)](https://make.fun/bounty/u-jackxyz72-the-headline-from-crypto-s-last-day-7da6dd4c)
 
 One line, written as the obituary the front page would actually run:
 
@@ -27,9 +27,9 @@ sharpest, then headline voice, then one-line delivery.
 
 ## How it runs
 
-`main.ts` writes the headline to `entry.txt` in `MAKEFUN_OUTPUT_DIR`
-(falling back to `/output`), creating the directory if needed. No network,
-no inputs, no dependencies.
+`main.ts` writes the headline — one line plus a trailing newline — to
+`entry.txt` in `MAKEFUN_OUTPUT_DIR` (falling back to `/output`), creating
+the directory if needed. No network, no inputs, no dependencies.
 
 ## License
 
